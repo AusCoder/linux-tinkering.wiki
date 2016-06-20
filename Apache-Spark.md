@@ -26,7 +26,7 @@ You should now be able to direct your browser to [localhost:8080](localhost:8080
 To create 4 slave instances create the environment file using
 ```bash
 cp ./conf/spark-env.sh.template ./conf/spark-env.sh
-echo "export SPARK_WORKER_INSTANCES=4" >> ./conf/spark-env.sh
+echo "export SPARK_EXECUTOR_INSTANCES=4" >> ./conf/spark-env.sh
 ```
 Now start the slaves with
 ```bash
